@@ -15,7 +15,6 @@ html{scroll-behavior:smooth}
   --paper:#FAF9F6;--paper-2:#F2F0EB;--paper-3:#E8E4DC;
   --f-ui:'DM Sans',sans-serif;--f-display:'DM Serif Display',serif;--f-mono:'DM Mono',monospace;
   --radius-sm:6px;--radius-md:10px;--radius-lg:16px;--radius-xl:24px;--radius-pill:999px;
-  /* active brand (swapped by JS) */
   --ca:#048222;--ca-l:#E6F4EA;--ca-m:#4AAF20;--ca-dark:#036019;
   --brand-font:'Poppins',sans-serif;
 }
@@ -23,11 +22,9 @@ html{scroll-behavior:smooth}
 body{font-family:var(--f-ui);font-size:15px;line-height:1.65;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 ::-webkit-scrollbar{width:3px}::-webkit-scrollbar-track{background:var(--paper-2)}::-webkit-scrollbar-thumb{background:var(--ca)}
 
-/* ── READING BAR ── */
 #rp{position:fixed;top:0;left:0;right:0;height:3px;z-index:200;background:var(--ink-10)}
 #rp-bar{height:100%;width:0;background:var(--ca);transition:width .08s linear}
 
-/* ── NAV ── */
 nav{
   position:fixed;top:3px;left:0;right:0;z-index:150;height:54px;
   display:flex;align-items:center;justify-content:space-between;
@@ -44,12 +41,8 @@ nav{
 .nav-back{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:5px 12px;border-radius:var(--radius-pill);border:1px solid var(--ink-10);cursor:pointer;background:transparent;color:var(--ink-60);display:none;transition:all .18s}
 .nav-back:hover{background:var(--paper-2)}
 
-/* ── PAGES ── */
 .page{display:none}.page.on{display:block}
 
-/* ════════════════════════════════════
-   HOME
-════════════════════════════════════ */
 .home-wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
 
 .hero{padding:120px 0 56px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;border-bottom:1px solid var(--ink-10)}
@@ -62,18 +55,15 @@ nav{
 .hero-big{font-family:var(--f-display);font-size:clamp(52px,8vw,96px);line-height:1;letter-spacing:-.04em}
 .hero-big-label{font-size:11px;color:var(--ink-30);margin-top:4px;font-weight:500}
 
-/* type strip */
 .type-strip{padding:16px 0;border-bottom:1px solid var(--ink-10);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .strip-label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-30);flex-shrink:0}
 .tok{font-size:11px;font-family:var(--f-mono);font-weight:500;padding:4px 10px;border-radius:var(--radius-sm);background:var(--paper-2);border:1px solid var(--ink-10);color:var(--ink-60)}
 
-/* swatch strip */
 .swatch-strip{padding:16px 0;border-bottom:1px solid var(--ink-10)}
 .sw-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .sw{display:flex;align-items:center;gap:7px;padding:5px 12px 5px 6px;border-radius:var(--radius-pill);border:1px solid var(--ink-10);font-size:11px;font-family:var(--f-mono);font-weight:500;color:var(--ink-60)}
 .sw-dot{width:14px;height:14px;border-radius:50%;flex-shrink:0}
 
-/* project grid */
 .cs-grid{padding:32px 0 56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:14px}
 .cs-card{border-radius:var(--radius-xl);border:1px solid var(--ink-10);background:var(--paper);padding:24px;cursor:pointer;transition:transform .22s,border-color .22s;text-decoration:none;color:inherit;display:block;position:relative;overflow:hidden}
 .cs-card::before{content:'';position:absolute;inset:0;border-radius:var(--radius-xl);opacity:0;transition:opacity .22s;pointer-events:none}
@@ -91,16 +81,9 @@ nav{
 .cs-arrow{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;transition:transform .18s}
 .cs-card:hover .cs-arrow{transform:translate(3px,-3px)}
 
-/* ════════════════════════════════════
-   CASE STUDY SHELL
-════════════════════════════════════ */
 .cs-wrap{max-width:820px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 80px}
 
-/* hero band – full brand color */
-.cs-band{
-  padding:88px 0 40px;
-  margin-bottom:0;
-}
+.cs-band{padding:88px 0 40px;margin-bottom:0}
 .cs-band-inner{max-width:820px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
 .cs-back-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;color:rgba(255,255,255,.7);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius-pill);padding:5px 14px;cursor:pointer;margin-bottom:28px;transition:all .15s}
 .cs-back-btn:hover{background:rgba(255,255,255,.2)}
@@ -108,14 +91,20 @@ nav{
 .cs-band-title{font-family:var(--f-display);font-size:clamp(26px,4.5vw,50px);line-height:1.1;letter-spacing:-.025em;color:#fff;margin-bottom:12px}
 .cs-band-lead{font-size:16px;line-height:1.7;opacity:.85;color:#fff;max-width:620px}
 
-/* meta strip */
-.meta-strip{display:flex;flex-wrap:wrap;border:1px solid var(--ink-10);border-radius:var(--radius-lg);overflow:hidden;background:var(--paper);margin:0 auto;max-width:820px;margin-top:0}
+/* ── META STRIP — centred, with padding-based width so margin:auto works ── */
+.meta-strip{
+  display:flex;flex-wrap:wrap;
+  border:1px solid var(--ink-10);border-radius:var(--radius-lg);overflow:hidden;
+  background:var(--paper);
+  margin:0 auto;
+  max-width:820px;
+  width:calc(100% - clamp(32px,8vw,96px));
+}
 .mc{flex:1;min-width:130px;padding:12px 16px;border-right:1px solid var(--ink-10)}
 .mc:last-child{border-right:none}
 .mc-l{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-30);margin-bottom:3px}
 .mc-v{font-size:13px;font-weight:500;color:var(--ink);line-height:1.4}
 
-/* sections */
 .sec{margin-bottom:48px}
 .sec-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .sec-badge{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 10px;border-radius:var(--radius-pill);flex-shrink:0}
@@ -124,17 +113,12 @@ nav{
 .sec p{font-size:15px;color:var(--ink-60);line-height:1.75;margin-bottom:12px}
 .sec p:last-child{margin-bottom:0}
 
-/* brand audit block — the KEY section */
-.brand-audit{
-  border-radius:var(--radius-xl);overflow:hidden;
-  border:1px solid var(--ink-10);margin:16px 0;
-}
+.brand-audit{border-radius:var(--radius-xl);overflow:hidden;border:1px solid var(--ink-10);margin:16px 0}
 .ba-header{padding:20px 24px;display:flex;align-items:center;gap:12px}
 .ba-header-logo{width:40px;height:40px;border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:#fff;flex-shrink:0}
 .ba-header-name{font-weight:700;font-size:17px}
 .ba-header-tagline{font-size:12px;opacity:.7;margin-top:2px}
 
-/* color palette row */
 .ba-section{padding:20px 24px;border-top:1px solid rgba(0,0,0,.06)}
 .ba-section-title{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.5;margin-bottom:14px}
 .palette-row{display:flex;gap:8px;flex-wrap:wrap}
@@ -145,32 +129,27 @@ nav{
 .pal-name{font-size:11px;font-weight:700;color:var(--ink);display:block}
 .pal-role{font-size:10px;color:var(--ink-30);font-weight:500;text-transform:uppercase;letter-spacing:.04em}
 
-/* typography specimen */
 .type-specimen{background:var(--paper);border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--ink-10);margin:8px 0}
 .ts-row{display:flex;align-items:baseline;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--ink-10);gap:12px;flex-wrap:wrap}
 .ts-row:last-child{border-bottom:none}
 .ts-sample{color:var(--ink)}
 .ts-info{font-size:10px;font-family:var(--f-mono);color:var(--ink-30);text-align:right;white-space:nowrap;flex-shrink:0}
 
-/* spacing scale */
 .spacing-scale{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;padding:12px 0}
 .sp-item{display:flex;flex-direction:column;align-items:center;gap:6px}
 .sp-bar{background:var(--ca);border-radius:3px;width:32px}
 .sp-label{font-size:10px;font-family:var(--f-mono);color:var(--ink-30)}
 
-/* blockquote */
 blockquote{border-left:3px solid var(--ca);padding:12px 18px;margin:20px 0;background:var(--ca-l);border-radius:0 var(--radius-md) var(--radius-md) 0}
 blockquote p{font-family:var(--f-display);font-style:italic;font-size:18px;color:var(--ink);line-height:1.45;margin:0!important}
 blockquote cite{display:block;margin-top:6px;font-style:normal;font-size:11px;font-family:var(--f-mono);color:var(--ink-30)}
 
-/* metrics */
 .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:16px 0}
 .m-card{background:var(--paper);border:1px solid var(--ink-10);border-radius:var(--radius-lg);padding:16px 12px;text-align:center;position:relative;overflow:hidden}
 .m-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--ca)}
 .m-num{font-family:var(--f-display);font-size:38px;line-height:1;color:var(--ca);display:block;letter-spacing:-.02em}
 .m-label{font-size:11px;color:var(--ink-60);margin-top:5px;line-height:1.4}
 
-/* before after */
 .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
 .ba-col{border-radius:var(--radius-lg);padding:16px}
 .ba-col.bef{background:#FDF5F3;border:1px solid rgba(180,50,30,.1)}
@@ -185,7 +164,6 @@ blockquote cite{display:block;margin-top:6px;font-style:normal;font-size:11px;fo
 .ba-col.bef .ba-list li::before{content:'✕';color:#C0402A}
 .ba-col.aft .ba-list li::before{content:'✓';color:var(--ca-dark)}
 
-/* steps */
 .steps{margin:14px 0}
 .step-item{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--ink-10)}
 .step-item:last-child{border-bottom:none}
@@ -193,14 +171,12 @@ blockquote cite{display:block;margin-top:6px;font-style:normal;font-size:11px;fo
 .step-t{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:3px}
 .step-d{font-size:13px;color:var(--ink-60);line-height:1.65}
 
-/* insights */
 .insights{display:flex;flex-direction:column;gap:8px;margin:14px 0}
 .insight{display:flex;gap:12px;background:var(--paper);border:1px solid var(--ink-10);border-radius:var(--radius-lg);padding:14px;border-left:3px solid var(--ca)}
 .ins-icon{width:34px;height:34px;border-radius:var(--radius-md);background:var(--ca-l);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--ca);flex-shrink:0}
 .ins-text{font-size:13px;color:var(--ink-60);line-height:1.7}
 .ins-text strong{color:var(--ink);font-weight:600}
 
-/* CTA */
 .cs-cta{border-radius:var(--radius-xl);padding:24px;margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
 .cs-cta h3{font-family:var(--f-display);font-size:22px;letter-spacing:-.02em;color:#fff;margin-bottom:4px}
 .cs-cta p{font-size:13px;color:rgba(255,255,255,.75)}
@@ -216,7 +192,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 @media(max-width:640px){
   .hero{grid-template-columns:1fr}.hero-right{text-align:left}
   .ba-grid{grid-template-columns:1fr}
-  .meta-strip{flex-direction:column}
+  .meta-strip{flex-direction:column;width:calc(100% - 32px)}
   .mc{border-right:none;border-bottom:1px solid var(--ink-10)}.mc:last-child{border-bottom:none}
   nav .nav-pills{display:none}
 }
@@ -242,9 +218,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
   </div>
 </nav>
 
-<!-- ══════════════════════════
-     HOME
-══════════════════════════ -->
+<!-- HOME -->
 <div class="page on" id="pg-home">
 <div class="home-wrap">
 
@@ -284,8 +258,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
   </div>
 
   <div class="cs-grid">
-
-    <!-- Card 1 -->
     <a class="cs-card" href="#" onclick="openCS(0);return false" style="--hover-bg:#E6F4EA">
       <div class="cs-card-num">01 / 05</div>
       <div class="cs-card-inner">
@@ -303,8 +275,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
       </div>
     </a>
-
-    <!-- Card 2 -->
     <a class="cs-card" href="#" onclick="openCS(1);return false">
       <div class="cs-card-num">02 / 05</div>
       <div class="cs-card-inner">
@@ -322,8 +292,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
       </div>
     </a>
-
-    <!-- Card 3 -->
     <a class="cs-card" href="#" onclick="openCS(2);return false">
       <div class="cs-card-num">03 / 05</div>
       <div class="cs-card-inner">
@@ -341,8 +309,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
       </div>
     </a>
-
-    <!-- Card 4 -->
     <a class="cs-card" href="#" onclick="openCS(3);return false">
       <div class="cs-card-num">04 / 05</div>
       <div class="cs-card-inner">
@@ -360,8 +326,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
       </div>
     </a>
-
-    <!-- Card 5 -->
     <a class="cs-card" href="#" onclick="openCS(4);return false">
       <div class="cs-card-num">05 / 05</div>
       <div class="cs-card-inner">
@@ -379,7 +343,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
       </div>
     </a>
-
   </div>
 </div>
 <footer>
@@ -393,12 +356,8 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 
-<!-- ══════════════════════════════════════════
-     CS 01 · DANCING NUMBERS · DESIGN SYSTEM
-     Brand: Green #048222 · Charcoal #35353A · Font: Poppins
-══════════════════════════════════════════ -->
+<!-- CS 01 · DANCING NUMBERS -->
 <div class="page" id="pg-0">
-<!-- Hero band in DN brand green -->
 <div class="cs-band" style="background:#048222">
   <div class="cs-band-inner">
     <button class="cs-back-btn" onclick="goHome()">← All work</button>
@@ -407,8 +366,8 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <p class="cs-band-lead" style="font-family:'Poppins',sans-serif">From 7 inconsistent button styles to a living design system — how token architecture and developer collaboration reduced handoff friction by 20% across a product used by 50,000+ accountants.</p>
   </div>
 </div>
-<div style="background:var(--paper);padding-top:0">
-  <div class="meta-strip" style="margin-left:clamp(16px,4vw,48px);margin-right:clamp(16px,4vw,48px)">
+<div style="background:var(--paper);padding:28px 0 0">
+  <div class="meta-strip">
     <div class="mc"><div class="mc-l">Role</div><div class="mc-v">UI/UX Designer · Systems lead</div></div>
     <div class="mc"><div class="mc-l">Duration</div><div class="mc-v">3 months (ongoing)</div></div>
     <div class="mc"><div class="mc-l">Tools</div><div class="mc-v">Figma · Tokens Studio</div></div>
@@ -417,8 +376,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 <div class="cs-wrap">
-
-  <!-- ★ BRAND AUDIT — the key section ★ -->
   <div class="sec" style="margin-top:40px">
     <div class="sec-head">
       <span class="sec-badge" style="background:#E6F4EA;color:#036019">Brand Audit</span>
@@ -428,7 +385,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <p>Before building the system, I documented the existing brand language. Dancing Numbers uses a distinctive green + charcoal palette with Poppins as their primary typeface — a clean, modern SaaS feel that needed to be codified into reusable tokens.</p>
 
     <div class="brand-audit">
-      <!-- Header -->
       <div class="ba-header" style="background:#048222">
         <div class="ba-header-logo" style="background:rgba(0,0,0,.15)">DN</div>
         <div>
@@ -437,66 +393,27 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
         <div style="margin-left:auto;font-family:'Poppins',sans-serif;font-size:11px;color:rgba(255,255,255,.6)">dancingnumbers.com</div>
       </div>
-
-      <!-- Color Palette -->
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Color Palette — 6 tokens defined</div>
         <div class="palette-row">
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#048222"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#048222</span></div>
-            <div class="pal-info"><span class="pal-name">Brand Green</span><span class="pal-role">Primary / CTA</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#036019"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#036019</span></div>
-            <div class="pal-info"><span class="pal-name">Green Dark</span><span class="pal-role">Hover state</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#E6F4EA"><span class="pal-hex" style="color:#048222">#E6F4EA</span></div>
-            <div class="pal-info"><span class="pal-name">Green Tint</span><span class="pal-role">BG / highlight</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#35353A"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#35353A</span></div>
-            <div class="pal-info"><span class="pal-name">Charcoal</span><span class="pal-role">Primary text</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#6B6E72"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#6B6E72</span></div>
-            <div class="pal-info"><span class="pal-name">Charcoal 60</span><span class="pal-role">Body copy</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#F5F5F5;border-bottom:1px solid #e0e0e0"><span class="pal-hex" style="color:#9B9B9B">#F5F5F5</span></div>
-            <div class="pal-info"><span class="pal-name">Off-white</span><span class="pal-role">Page surface</span></div>
-          </div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#048222"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#048222</span></div><div class="pal-info"><span class="pal-name">Brand Green</span><span class="pal-role">Primary / CTA</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#036019"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#036019</span></div><div class="pal-info"><span class="pal-name">Green Dark</span><span class="pal-role">Hover state</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#E6F4EA"><span class="pal-hex" style="color:#048222">#E6F4EA</span></div><div class="pal-info"><span class="pal-name">Green Tint</span><span class="pal-role">BG / highlight</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#35353A"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#35353A</span></div><div class="pal-info"><span class="pal-name">Charcoal</span><span class="pal-role">Primary text</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#6B6E72"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#6B6E72</span></div><div class="pal-info"><span class="pal-name">Charcoal 60</span><span class="pal-role">Body copy</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#F5F5F5;border-bottom:1px solid #e0e0e0"><span class="pal-hex" style="color:#9B9B9B">#F5F5F5</span></div><div class="pal-info"><span class="pal-name">Off-white</span><span class="pal-role">Page surface</span></div></div>
         </div>
       </div>
-
-      <!-- Typography -->
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Typography — Poppins across all UI</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:32px;font-weight:700;color:#35353A;letter-spacing:-.02em">H1 Page Heading</span>
-            <span class="ts-info">Poppins 700 · 32px · −0.02em</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:600;color:#35353A">Section Heading</span>
-            <span class="ts-info">Poppins 600 · 22px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:15px;font-weight:400;color:#6B6E72">Body text — accountants reading SaaS documentation at speed</span>
-            <span class="ts-info">Poppins 400 · 15px · 1.7 lh</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#6B6E72">UI label, navigation, button text</span>
-            <span class="ts-info">Poppins 500 · 13px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#9B9B9B">EYEBROW LABEL · SECTION TAG</span>
-            <span class="ts-info">Poppins 600 · 11px · 0.07em</span>
-          </div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:32px;font-weight:700;color:#35353A;letter-spacing:-.02em">H1 Page Heading</span><span class="ts-info">Poppins 700 · 32px · −0.02em</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:600;color:#35353A">Section Heading</span><span class="ts-info">Poppins 600 · 22px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:15px;font-weight:400;color:#6B6E72">Body text — accountants reading SaaS documentation at speed</span><span class="ts-info">Poppins 400 · 15px · 1.7 lh</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;color:#6B6E72">UI label, navigation, button text</span><span class="ts-info">Poppins 500 · 13px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#9B9B9B">EYEBROW LABEL · SECTION TAG</span><span class="ts-info">Poppins 600 · 11px · 0.07em</span></div>
         </div>
       </div>
-
-      <!-- Spacing -->
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Spacing System — 8pt grid</div>
         <div class="spacing-scale">
@@ -510,8 +427,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
           <div class="sp-item"><div class="sp-bar" style="height:80px;background:#048222"></div><span class="sp-label">80px</span></div>
         </div>
       </div>
-
-      <!-- Component tokens -->
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Key component tokens defined</div>
         <div style="display:flex;flex-wrap:wrap;gap:8px">
@@ -586,10 +501,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 
-<!-- ══════════════════════════════════════════
-     CS 02 · SLEEPSIA · UX AUDIT
-     Brand: Navy #096790 · Orange #FFCB2D · Font: Nunito
-══════════════════════════════════════════ -->
+<!-- CS 02 · SLEEPSIA -->
 <div class="page" id="pg-1">
 <div class="cs-band" style="background:#096790">
   <div class="cs-band-inner">
@@ -599,7 +511,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <p class="cs-band-lead" style="font-family:'Nunito',sans-serif">5 users. 4 tasks. 4 critical findings. A moderated study on Sleepsia's D2C storefront uncovering why mobile users shop by pain concern — not product type.</p>
   </div>
 </div>
-<div style="background:var(--paper);padding:28px clamp(16px,4vw,48px) 0">
+<div style="background:var(--paper);padding:28px 0 0">
   <div class="meta-strip">
     <div class="mc"><div class="mc-l">Methods</div><div class="mc-v">Usability testing · Heuristic eval</div></div>
     <div class="mc"><div class="mc-l">Users</div><div class="mc-v">5 · Women 25–45 · Android</div></div>
@@ -609,16 +521,10 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 <div class="cs-wrap">
-
-  <!-- ★ BRAND AUDIT ★ -->
   <div class="sec" style="margin-top:40px">
-    <div class="sec-head">
-      <span class="sec-badge" style="background:#E5F2F8;color:#096790">Brand Audit</span>
-      <span class="sec-line"></span>
-    </div>
+    <div class="sec-head"><span class="sec-badge" style="background:#E5F2F8;color:#096790">Brand Audit</span><span class="sec-line"></span></div>
     <h2>Sleepsia — the design language I documented</h2>
     <p>Sleepsia's brand uses a trust-building navy + an energetic orange accent, with Nunito's friendly rounded forms to make a sleep health brand feel approachable rather than clinical.</p>
-
     <div class="brand-audit">
       <div class="ba-header" style="background:#096790">
         <div class="ba-header-logo" style="background:rgba(0,0,0,.2)">SL</div>
@@ -628,63 +534,27 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
         <div style="margin-left:auto;font-family:'Nunito',sans-serif;font-size:11px;color:rgba(255,255,255,.55)">sleepsia.in</div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Color Palette — 6 tokens documented</div>
         <div class="palette-row">
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#096790"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#096790</span></div>
-            <div class="pal-info"><span class="pal-name">Brand Navy</span><span class="pal-role">Primary / trust</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#065270"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#065270</span></div>
-            <div class="pal-info"><span class="pal-name">Navy Dark</span><span class="pal-role">Hover / depth</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#FFCB2D"><span class="pal-hex" style="color:#5A3E00">#FFCB2D</span></div>
-            <div class="pal-info"><span class="pal-name">CTA Yellow</span><span class="pal-role">CTA button</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#E5F2F8"><span class="pal-hex" style="color:#096790">#E5F2F8</span></div>
-            <div class="pal-info"><span class="pal-name">Navy Tint</span><span class="pal-role">Backgrounds</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#0D2F3F"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#0D2F3F</span></div>
-            <div class="pal-info"><span class="pal-name">Deep Navy</span><span class="pal-role">Headings</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#F2FAFD;border-bottom:1px solid #dde8f5"><span class="pal-hex" style="color:#89BBCC">#F2FAFD</span></div>
-            <div class="pal-info"><span class="pal-name">Ice White</span><span class="pal-role">Surface</span></div>
-          </div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#096790"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#096790</span></div><div class="pal-info"><span class="pal-name">Brand Navy</span><span class="pal-role">Primary / trust</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#065270"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#065270</span></div><div class="pal-info"><span class="pal-name">Navy Dark</span><span class="pal-role">Hover / depth</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#FFCB2D"><span class="pal-hex" style="color:#5A3E00">#FFCB2D</span></div><div class="pal-info"><span class="pal-name">CTA Yellow</span><span class="pal-role">CTA button</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#E5F2F8"><span class="pal-hex" style="color:#096790">#E5F2F8</span></div><div class="pal-info"><span class="pal-name">Navy Tint</span><span class="pal-role">Backgrounds</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#0D2F3F"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#0D2F3F</span></div><div class="pal-info"><span class="pal-name">Deep Navy</span><span class="pal-role">Headings</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#F2FAFD;border-bottom:1px solid #dde8f5"><span class="pal-hex" style="color:#89BBCC">#F2FAFD</span></div><div class="pal-info"><span class="pal-name">Ice White</span><span class="pal-role">Surface</span></div></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Typography — Nunito for warmth + readability</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:30px;font-weight:800;color:#0D2F3F;letter-spacing:-.01em">Sleep Better Tonight</span>
-            <span class="ts-info">Nunito 800 · 30px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:20px;font-weight:700;color:#0D2F3F">Memory Foam Pillows for Neck Pain</span>
-            <span class="ts-info">Nunito 700 · 20px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:15px;font-weight:400;color:#2A5060">India's most trusted sleep brand — cervical, lumbar, and knee support</span>
-            <span class="ts-info">Nunito 400 · 15px · 1.75 lh</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:600;color:#096790">Shop by Concern · Shop by Category · Deals</span>
-            <span class="ts-info">Nunito 600 · 13px · nav</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="display:inline-flex;align-items:center;gap:8px"><span style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;background:#FFCB2D;color:#3A2800;padding:8px 20px;border-radius:6px">Add to Cart</span><span style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;background:#096790;color:#fff;padding:8px 20px;border-radius:6px">Buy Now</span></span>
-            <span class="ts-info">Nunito 700 · button CTA</span>
-          </div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:30px;font-weight:800;color:#0D2F3F;letter-spacing:-.01em">Sleep Better Tonight</span><span class="ts-info">Nunito 800 · 30px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:20px;font-weight:700;color:#0D2F3F">Memory Foam Pillows for Neck Pain</span><span class="ts-info">Nunito 700 · 20px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:15px;font-weight:400;color:#2A5060">India's most trusted sleep brand — cervical, lumbar, and knee support</span><span class="ts-info">Nunito 400 · 15px · 1.75 lh</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:600;color:#096790">Shop by Concern · Shop by Category · Deals</span><span class="ts-info">Nunito 600 · 13px · nav</span></div>
+          <div class="ts-row"><span class="ts-sample" style="display:inline-flex;align-items:center;gap:8px"><span style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;background:#FFCB2D;color:#3A2800;padding:8px 20px;border-radius:6px">Add to Cart</span><span style="font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;background:#096790;color:#fff;padding:8px 20px;border-radius:6px">Buy Now</span></span><span class="ts-info">Nunito 700 · button CTA</span></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Component tokens defined</div>
         <div style="display:flex;flex-wrap:wrap;gap:8px">
@@ -703,22 +573,10 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <div class="sec-head"><span class="sec-badge" style="background:#E5F2F8;color:#096790">Research Findings</span><span class="sec-line"></span></div>
     <h2>4 critical findings from 5 sessions</h2>
     <div class="steps">
-      <div class="step-item">
-        <div class="step-n" style="color:#096790">F1</div>
-        <div><div class="step-t">People navigate by concern, not product type</div><div class="step-d">4/5 participants tried to find "something for neck pain" but the nav forced product categories. Quote: <em>"I just want to know which one is good for neck pain — why is there no option for that?"</em></div></div>
-      </div>
-      <div class="step-item">
-        <div class="step-n" style="color:#096790">F2</div>
-        <div><div class="step-t">Trust signals buried below fold on mobile</div><div class="step-d">All 5 participants scrolled past Add to Cart before finding reviews. On Amazon they appear in the first screen. Quote: <em>"I'm not buying without reviews. Where are the reviews?"</em></div></div>
-      </div>
-      <div class="step-item">
-        <div class="step-n" style="color:#096790">F3</div>
-        <div><div class="step-t">Homepage carousel treated as advertising</div><div class="step-d">3/5 ignored the homepage after the auto-advancing carousel started. Zero participants read text on any slide.</div></div>
-      </div>
-      <div class="step-item">
-        <div class="step-n" style="color:#096790">F4</div>
-        <div><div class="step-t">Size uncertainty causing pre-checkout exits</div><div class="step-d">3/5 expressed sizing uncertainty and left the site to check elsewhere. The spec table existed but was not scannable on mobile.</div></div>
-      </div>
+      <div class="step-item"><div class="step-n" style="color:#096790">F1</div><div><div class="step-t">People navigate by concern, not product type</div><div class="step-d">4/5 participants tried to find "something for neck pain" but the nav forced product categories. Quote: <em>"I just want to know which one is good for neck pain — why is there no option for that?"</em></div></div></div>
+      <div class="step-item"><div class="step-n" style="color:#096790">F2</div><div><div class="step-t">Trust signals buried below fold on mobile</div><div class="step-d">All 5 participants scrolled past Add to Cart before finding reviews. On Amazon they appear in the first screen. Quote: <em>"I'm not buying without reviews. Where are the reviews?"</em></div></div></div>
+      <div class="step-item"><div class="step-n" style="color:#096790">F3</div><div><div class="step-t">Homepage carousel treated as advertising</div><div class="step-d">3/5 ignored the homepage after the auto-advancing carousel started. Zero participants read text on any slide.</div></div></div>
+      <div class="step-item"><div class="step-n" style="color:#096790">F4</div><div><div class="step-t">Size uncertainty causing pre-checkout exits</div><div class="step-d">3/5 expressed sizing uncertainty and left the site to check elsewhere. The spec table existed but was not scannable on mobile.</div></div></div>
     </div>
   </div>
 
@@ -753,7 +611,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <div class="sec-head"><span class="sec-badge" style="background:#E5F2F8;color:#096790">Outcome</span><span class="sec-line"></span></div>
     <h2>Measured impact</h2>
     <div class="metrics">
-      <div class="m-card" style="--ca:#096790;--ca-l:#E5F2F8"><span class="m-num" style="color:#096790">3→1</span><div class="m-label">Nav levels to reach a product category</div></div>
+      <div class="m-card"><span class="m-num" style="color:#096790">3→1</span><div class="m-label">Nav levels to reach a product category</div></div>
       <div class="m-card"><span class="m-num" style="color:#096790">+18%</span><div class="m-label">Product page scroll depth (GA4, 60 days)</div></div>
       <div class="m-card"><span class="m-num" style="color:#096790">5/5</span><div class="m-label">Task completion in follow-up usability session</div></div>
       <div class="m-card"><span class="m-num" style="color:#096790">0</span><div class="m-label">User exits from size confusion post-redesign</div></div>
@@ -771,10 +629,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 
-<!-- ══════════════════════════════════════════
-     CS 03 · HANDOFFNOTE · ZERO TO 1
-     Brand: Created from scratch — slate + indigo
-══════════════════════════════════════════ -->
+<!-- CS 03 · HANDOFFNOTE -->
 <div class="page" id="pg-2">
 <div class="cs-band" style="background:#2D3748">
   <div class="cs-band-inner">
@@ -784,7 +639,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <p class="cs-band-lead" style="font-family:'Poppins',sans-serif">A Figma plugin concept born from real friction. 7 interviews with designers and developers. A full brand identity created from scratch.</p>
   </div>
 </div>
-<div style="background:var(--paper);padding:28px clamp(16px,4vw,48px) 0">
+<div style="background:var(--paper);padding:28px 0 0">
   <div class="meta-strip">
     <div class="mc"><div class="mc-l">Type</div><div class="mc-v">Self-initiated concept</div></div>
     <div class="mc"><div class="mc-l">Research</div><div class="mc-v">7 interviews · designers + devs</div></div>
@@ -795,13 +650,9 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 
 <div class="cs-wrap">
   <div class="sec" style="margin-top:40px">
-    <div class="sec-head">
-      <span class="sec-badge" style="background:#EDF2F7;color:#2D3748">Brand Identity Created</span>
-      <span class="sec-line"></span>
-    </div>
+    <div class="sec-head"><span class="sec-badge" style="background:#EDF2F7;color:#2D3748">Brand Identity Created</span><span class="sec-line"></span></div>
     <h2>HandoffNote — brand built from zero</h2>
     <p>Since this was a self-initiated concept with no existing brand, I created the full visual identity as part of the design process. The brand needed to feel like a developer tool — precise, calm, focused.</p>
-
     <div class="brand-audit">
       <div class="ba-header" style="background:#2D3748">
         <div class="ba-header-logo" style="background:#5A67D8;font-family:'Poppins',sans-serif">HN</div>
@@ -811,52 +662,23 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
         <div style="margin-left:auto;font-family:'Poppins',sans-serif;font-size:11px;color:rgba(255,255,255,.4)">concept · 2024</div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Brand Color Palette — designed for a Figma plugin</div>
         <div class="palette-row">
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#5A67D8"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#5A67D8</span></div>
-            <div class="pal-info"><span class="pal-name">Indigo</span><span class="pal-role">Primary / active</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#434190"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#434190</span></div>
-            <div class="pal-info"><span class="pal-name">Indigo Dark</span><span class="pal-role">Hover state</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#2D3748"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#2D3748</span></div>
-            <div class="pal-info"><span class="pal-name">Slate</span><span class="pal-role">UI surface</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#EBF4FF"><span class="pal-hex" style="color:#5A67D8">#EBF4FF</span></div>
-            <div class="pal-info"><span class="pal-name">Indigo Tint</span><span class="pal-role">Highlight BG</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#4A4E6E"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#4A4E6E</span></div>
-            <div class="pal-info"><span class="pal-name">Gray 700</span><span class="pal-role">Body text</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#F7FAFC;border-bottom:1px solid #e2e8f0"><span class="pal-hex" style="color:#A0AEC0">#F7FAFC</span></div>
-            <div class="pal-info"><span class="pal-name">Gray 50</span><span class="pal-role">Surface</span></div>
-          </div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#5A67D8"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#5A67D8</span></div><div class="pal-info"><span class="pal-name">Indigo</span><span class="pal-role">Primary / active</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#434190"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#434190</span></div><div class="pal-info"><span class="pal-name">Indigo Dark</span><span class="pal-role">Hover state</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#2D3748"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#2D3748</span></div><div class="pal-info"><span class="pal-name">Slate</span><span class="pal-role">UI surface</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#EBF4FF"><span class="pal-hex" style="color:#5A67D8">#EBF4FF</span></div><div class="pal-info"><span class="pal-name">Indigo Tint</span><span class="pal-role">Highlight BG</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#4A4E6E"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#4A4E6E</span></div><div class="pal-info"><span class="pal-name">Gray 700</span><span class="pal-role">Body text</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#F7FAFC;border-bottom:1px solid #e2e8f0"><span class="pal-hex" style="color:#A0AEC0">#F7FAFC</span></div><div class="pal-info"><span class="pal-name">Gray 50</span><span class="pal-role">Surface</span></div></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Typography — Inter for developer-adjacent precision</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span class="ts-sample" style="font-size:26px;font-weight:700;color:#2D3748;letter-spacing:-.02em;font-family:sans-serif">Document your decisions.</span>
-            <span class="ts-info">Inter 700 · 26px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-size:15px;color:#4A4E6E;line-height:1.7;font-family:sans-serif">Annotate rationale directly on frames. Surface it in Dev Mode. Zero friction.</span>
-            <span class="ts-info">Inter 400 · 15px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:var(--f-mono);font-size:13px;color:#5A67D8">decision: "Used 8px gap, not 12" · constraint: "Mobile breakpoint"</span>
-            <span class="ts-info">DM Mono · annotation data</span>
-          </div>
+          <div class="ts-row"><span class="ts-sample" style="font-size:26px;font-weight:700;color:#2D3748;letter-spacing:-.02em;font-family:sans-serif">Document your decisions.</span><span class="ts-info">Inter 700 · 26px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-size:15px;color:#4A4E6E;line-height:1.7;font-family:sans-serif">Annotate rationale directly on frames. Surface it in Dev Mode. Zero friction.</span><span class="ts-info">Inter 400 · 15px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:var(--f-mono);font-size:13px;color:#5A67D8">decision: "Used 8px gap, not 12" · constraint: "Mobile breakpoint"</span><span class="ts-info">DM Mono · annotation data</span></div>
         </div>
       </div>
     </div>
@@ -887,10 +709,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 
-<!-- ══════════════════════════════════════════
-     CS 04 · GOPT · ACCESSIBILITY
-     Brand: Teal #1E2055 · Charcoal #3D3D3D · Font: Raleway
-══════════════════════════════════════════ -->
+<!-- CS 04 · GOPT -->
 <div class="page" id="pg-3">
 <div class="cs-band" style="background:#1E2055">
   <div class="cs-band-inner">
@@ -900,7 +719,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <p class="cs-band-lead" style="font-family:'Raleway',sans-serif">A full WCAG 2.2 audit of GOPT's teal healthcare UI — 7 critical failures found, all fixed. A product for people in distress must be usable by people in distress.</p>
   </div>
 </div>
-<div style="background:var(--paper);padding:28px clamp(16px,4vw,48px) 0">
+<div style="background:var(--paper);padding:28px 0 0">
   <div class="meta-strip">
     <div class="mc"><div class="mc-l">Scope</div><div class="mc-v">WCAG 2.2 AA full audit</div></div>
     <div class="mc"><div class="mc-l">Tools</div><div class="mc-v">Figma · Colour Contrast Analyser · Axe</div></div>
@@ -910,16 +729,10 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 <div class="cs-wrap">
-
-  <!-- ★ BRAND AUDIT ★ -->
   <div class="sec" style="margin-top:40px">
-    <div class="sec-head">
-      <span class="sec-badge" style="background:#EBEBF8;color:#13154A">Brand Audit</span>
-      <span class="sec-line"></span>
-    </div>
+    <div class="sec-head"><span class="sec-badge" style="background:#EBEBF8;color:#13154A">Brand Audit</span><span class="sec-line"></span></div>
     <h2>GOPT — the brand language I audited</h2>
     <p>GOPT's teal-and-charcoal palette with Raleway's elegant letterforms positions it as a modern healthcare tool. The problem: the original palette had multiple contrast failures that made it inaccessible for the very users it was built to serve.</p>
-
     <div class="brand-audit">
       <div class="ba-header" style="background:#1E2055;border-bottom:4px solid #FCB116">
         <div class="ba-header-logo" style="background:#FCB116;color:#3A2A00;font-family:'Raleway',sans-serif">GP</div>
@@ -929,85 +742,34 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
         <div style="margin-left:auto;font-family:'Raleway',sans-serif;font-size:11px;color:rgba(255,255,255,.5)">gopt.d-crm.in</div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Color Palette — before vs. after WCAG fixes</div>
         <div class="palette-row">
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#1E2055"><span class="pal-hex" style="color:#fff">#1E2055</span></div>
-            <div class="pal-info"><span class="pal-name">Brand Teal</span><span class="pal-role">Primary / active</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#16184A"><span class="pal-hex" style="color:#fff">#16184A</span></div>
-            <div class="pal-info"><span class="pal-name">Teal Dark</span><span class="pal-role">Hover / 5.2:1 ✓</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#EBEBF8"><span class="pal-hex" style="color:#1E2055">#EBEBF8</span></div>
-            <div class="pal-info"><span class="pal-name">Teal Tint</span><span class="pal-role">Highlight BG</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#FCB116"><span class="pal-hex" style="color:#6B4500">#FCB116</span></div>
-            <div class="pal-info"><span class="pal-name">Brand Yellow</span><span class="pal-role">CTA / accent</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#3D3D3D"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#3D3D3D</span></div>
-            <div class="pal-info"><span class="pal-name">Charcoal</span><span class="pal-role">11.2:1 ✓ pass</span></div>
-          </div>
-          <div class="pal-swatch" style="position:relative">
-            <div class="pal-color" style="background:#9799CC"><span class="pal-hex" style="color:#fff">#9799CC</span></div>
-            <div class="pal-info"><span class="pal-name">Navy Light</span><span class="pal-role" style="color:#B83C28">2.1:1 ✕ fail</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#525252"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#525252</span></div>
-            <div class="pal-info"><span class="pal-name">Fixed Gray</span><span class="pal-role" style="color:#1E2055">7.0:1 ✓ AAA</span></div>
-          </div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#1E2055"><span class="pal-hex" style="color:#fff">#1E2055</span></div><div class="pal-info"><span class="pal-name">Brand Teal</span><span class="pal-role">Primary / active</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#16184A"><span class="pal-hex" style="color:#fff">#16184A</span></div><div class="pal-info"><span class="pal-name">Teal Dark</span><span class="pal-role">Hover / 5.2:1 ✓</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#EBEBF8"><span class="pal-hex" style="color:#1E2055">#EBEBF8</span></div><div class="pal-info"><span class="pal-name">Teal Tint</span><span class="pal-role">Highlight BG</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#FCB116"><span class="pal-hex" style="color:#6B4500">#FCB116</span></div><div class="pal-info"><span class="pal-name">Brand Yellow</span><span class="pal-role">CTA / accent</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#3D3D3D"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#3D3D3D</span></div><div class="pal-info"><span class="pal-name">Charcoal</span><span class="pal-role">11.2:1 ✓ pass</span></div></div>
+          <div class="pal-swatch" style="position:relative"><div class="pal-color" style="background:#9799CC"><span class="pal-hex" style="color:#fff">#9799CC</span></div><div class="pal-info"><span class="pal-name">Navy Light</span><span class="pal-role" style="color:#B83C28">2.1:1 ✕ fail</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#525252"><span class="pal-hex" style="color:rgba(255,255,255,.8)">#525252</span></div><div class="pal-info"><span class="pal-name">Fixed Gray</span><span class="pal-role" style="color:#1E2055">7.0:1 ✓ AAA</span></div></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Typography — Raleway, elegant healthcare feel</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Raleway',sans-serif;font-size:28px;font-weight:700;color:#3D3D3D;letter-spacing:-.01em">Map Your Pain. Get Help.</span>
-            <span class="ts-info">Raleway 700 · 28px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Raleway',sans-serif;font-size:18px;font-weight:600;color:#3D3D3D">Select affected body area</span>
-            <span class="ts-info">Raleway 600 · 18px</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Raleway',sans-serif;font-size:15px;font-weight:400;color:#525252">Tap on the anatomy model to pinpoint your pain location. Then rate severity from 1 to 10.</span>
-            <span class="ts-info">Raleway 400 · 15px · 1.75 lh</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="display:flex;align-items:center;gap:8px">
-              <span style="font-family:'Raleway',sans-serif;font-size:13px;font-weight:600;background:#1E2055;color:#fff;padding:8px 18px;border-radius:6px">Send to Doctor</span>
-              <span style="font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;background:#FCB116;color:#3A2A00;padding:8px 16px;border-radius:6px">View Report</span>
-            </span>
-            <span class="ts-info">Raleway 600 · button</span>
-          </div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Raleway',sans-serif;font-size:28px;font-weight:700;color:#3D3D3D;letter-spacing:-.01em">Map Your Pain. Get Help.</span><span class="ts-info">Raleway 700 · 28px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Raleway',sans-serif;font-size:18px;font-weight:600;color:#3D3D3D">Select affected body area</span><span class="ts-info">Raleway 600 · 18px</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Raleway',sans-serif;font-size:15px;font-weight:400;color:#525252">Tap on the anatomy model to pinpoint your pain location. Then rate severity from 1 to 10.</span><span class="ts-info">Raleway 400 · 15px · 1.75 lh</span></div>
+          <div class="ts-row"><span class="ts-sample" style="display:flex;align-items:center;gap:8px"><span style="font-family:'Raleway',sans-serif;font-size:13px;font-weight:600;background:#1E2055;color:#fff;padding:8px 18px;border-radius:6px">Send to Doctor</span><span style="font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;background:#FCB116;color:#3A2A00;padding:8px 16px;border-radius:6px">View Report</span></span><span class="ts-info">Raleway 600 · button</span></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">WCAG 2.2 contrast ratios — before & after</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#9597C8;font-weight:500">#9597C8 on white — original teal text</span>
-            <span class="ts-info" style="color:#B83C28;font-weight:700">1.8:1 · FAILS</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#16184A;font-weight:500">#16184A on white — darkened teal</span>
-            <span class="ts-info" style="color:#1E2055;font-weight:700">5.2:1 · AA ✓</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#8B8B8B;font-weight:500">#8B8B8B on white — original secondary text</span>
-            <span class="ts-info" style="color:#B83C28;font-weight:700">2.8:1 · FAILS</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#525252;font-weight:500">#525252 on white — fixed secondary text</span>
-            <span class="ts-info" style="color:#1E2055;font-weight:700">7.0:1 · AAA ✓</span>
-          </div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#9597C8;font-weight:500">#9597C8 on white — original teal text</span><span class="ts-info" style="color:#B83C28;font-weight:700">1.8:1 · FAILS</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#16184A;font-weight:500">#16184A on white — darkened teal</span><span class="ts-info" style="color:#1E2055;font-weight:700">5.2:1 · AA ✓</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#8B8B8B;font-weight:500">#8B8B8B on white — original secondary text</span><span class="ts-info" style="color:#B83C28;font-weight:700">2.8:1 · FAILS</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#525252;font-weight:500">#525252 on white — fixed secondary text</span><span class="ts-info" style="color:#1E2055;font-weight:700">7.0:1 · AAA ✓</span></div>
         </div>
       </div>
     </div>
@@ -1066,10 +828,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 
-<!-- ══════════════════════════════════════════
-     CS 05 · DANCING NUMBERS · MOTION
-     Same brand: Green #048222 · Charcoal #35353A · Poppins
-══════════════════════════════════════════ -->
+<!-- CS 05 · DANCING NUMBERS MOTION -->
 <div class="page" id="pg-4">
 <div class="cs-band" style="background:#35353A">
   <div class="cs-band-inner">
@@ -1079,7 +838,7 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
     <p class="cs-band-lead" style="font-family:'Poppins',sans-serif">How motion tokens in Dancing Numbers' green + charcoal system reduced new-user drop-off by 25% — and the principles behind every timing and easing decision.</p>
   </div>
 </div>
-<div style="background:var(--paper);padding:28px clamp(16px,4vw,48px) 0">
+<div style="background:var(--paper);padding:28px 0 0">
   <div class="meta-strip">
     <div class="mc"><div class="mc-l">Tools</div><div class="mc-v">Figma Smart Animate · Lottie · Principle</div></div>
     <div class="mc"><div class="mc-l">Flows</div><div class="mc-v">Sign-up · QuickBooks connect · First export</div></div>
@@ -1089,16 +848,10 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 
 <div class="cs-wrap">
-
-  <!-- ★ BRAND + MOTION TOKENS ★ -->
   <div class="sec" style="margin-top:40px">
-    <div class="sec-head">
-      <span class="sec-badge" style="background:#E6F4EA;color:#036019">Brand + Motion Tokens</span>
-      <span class="sec-line"></span>
-    </div>
+    <div class="sec-head"><span class="sec-badge" style="background:#E6F4EA;color:#036019">Brand + Motion Tokens</span><span class="sec-line"></span></div>
     <h2>Dancing Numbers motion system — built on brand tokens</h2>
     <p>All motion decisions were built on top of the existing Dancing Numbers brand tokens — green primary, charcoal text, Poppins type. The motion layer added duration and easing tokens, documented in the same system.</p>
-
     <div class="brand-audit">
       <div class="ba-header" style="background:#35353A">
         <div class="ba-header-logo" style="background:#048222;font-family:'Poppins',sans-serif">DN</div>
@@ -1108,74 +861,32 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
         </div>
         <div style="margin-left:auto;font-family:'Poppins',sans-serif;font-size:11px;color:rgba(255,255,255,.35)">dancingnumbers.com</div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Brand Color Palette — motion uses brand tokens</div>
         <div class="palette-row">
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#048222"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#048222</span></div>
-            <div class="pal-info"><span class="pal-name">Brand Green</span><span class="pal-role">Progress / success</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#35353A"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#35353A</span></div>
-            <div class="pal-info"><span class="pal-name">Charcoal</span><span class="pal-role">UI surface / text</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#E6F4EA"><span class="pal-hex" style="color:#048222">#E6F4EA</span></div>
-            <div class="pal-info"><span class="pal-name">Green Tint</span><span class="pal-role">Celebration BG</span></div>
-          </div>
-          <div class="pal-swatch">
-            <div class="pal-color" style="background:#F5F5F5;border-bottom:1px solid #e0e0e0"><span class="pal-hex" style="color:#9B9B9B">#F5F5F5</span></div>
-            <div class="pal-info"><span class="pal-name">Off-white</span><span class="pal-role">Onboarding BG</span></div>
-          </div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#048222"><span class="pal-hex" style="color:rgba(255,255,255,.9)">#048222</span></div><div class="pal-info"><span class="pal-name">Brand Green</span><span class="pal-role">Progress / success</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#35353A"><span class="pal-hex" style="color:rgba(255,255,255,.85)">#35353A</span></div><div class="pal-info"><span class="pal-name">Charcoal</span><span class="pal-role">UI surface / text</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#E6F4EA"><span class="pal-hex" style="color:#048222">#E6F4EA</span></div><div class="pal-info"><span class="pal-name">Green Tint</span><span class="pal-role">Celebration BG</span></div></div>
+          <div class="pal-swatch"><div class="pal-color" style="background:#F5F5F5;border-bottom:1px solid #e0e0e0"><span class="pal-hex" style="color:#9B9B9B">#F5F5F5</span></div><div class="pal-info"><span class="pal-name">Off-white</span><span class="pal-role">Onboarding BG</span></div></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Motion Token System — added to DN design system</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-duration-micro: 120ms</span>
-            <span class="ts-info">Button fills, checkbox checks</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-duration-fast: 180ms</span>
-            <span class="ts-info">Input focus rings, tooltips</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-duration-base: 280ms</span>
-            <span class="ts-info">Screen transitions, modals</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-ease-enter: cubic-bezier(0,0,.2,1)</span>
-            <span class="ts-info">Ease-out — entering elements</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-ease-exit: cubic-bezier(.4,0,1,1)</span>
-            <span class="ts-info">Ease-in — exiting elements</span>
-          </div>
-          <div class="ts-row">
-            <span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-ease-progress: linear</span>
-            <span class="ts-info">Progress bars — mechanical feel</span>
-          </div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-duration-micro: 120ms</span><span class="ts-info">Button fills, checkbox checks</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-duration-fast: 180ms</span><span class="ts-info">Input focus rings, tooltips</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-duration-base: 280ms</span><span class="ts-info">Screen transitions, modals</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-ease-enter: cubic-bezier(0,0,.2,1)</span><span class="ts-info">Ease-out — entering elements</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-ease-exit: cubic-bezier(.4,0,1,1)</span><span class="ts-info">Ease-in — exiting elements</span></div>
+          <div class="ts-row"><span style="font-family:var(--f-mono);font-size:13px;color:#048222;font-weight:500">--dn-ease-progress: linear</span><span class="ts-info">Progress bars — mechanical feel</span></div>
         </div>
       </div>
-
       <div class="ba-section" style="background:#FAFAFA">
         <div class="ba-section-title">Typography in onboarding — same Poppins system</div>
         <div class="type-specimen">
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:700;color:#35353A">Connect QuickBooks</span>
-            <span class="ts-info">Poppins 700 · 22px · onboarding h1</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:15px;color:#6B6E72">Connecting to QuickBooks... Verifying permissions... Almost there</span>
-            <span class="ts-info">Poppins 400 · 15px · status text</span>
-          </div>
-          <div class="ts-row">
-            <span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#048222">✓ 847 records exported to QuickBooks</span>
-            <span class="ts-info">Poppins 600 · success message</span>
-          </div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:700;color:#35353A">Connect QuickBooks</span><span class="ts-info">Poppins 700 · 22px · onboarding h1</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:15px;color:#6B6E72">Connecting to QuickBooks... Verifying permissions... Almost there</span><span class="ts-info">Poppins 400 · 15px · status text</span></div>
+          <div class="ts-row"><span class="ts-sample" style="font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;color:#048222">✓ 847 records exported to QuickBooks</span><span class="ts-info">Poppins 600 · success message</span></div>
         </div>
       </div>
     </div>
@@ -1212,7 +923,6 @@ footer{max-width:1120px;margin:0 auto;padding:24px clamp(16px,4vw,56px) 40px;bor
 </div>
 </div>
 
-<!-- ══════════ JS ══════════ -->
 <script>
 const BRANDS = [
   {ca:'#048222',cal:'#E6F4EA',cam:'#4AAF20',cad:'#036019'},
